@@ -1,0 +1,28 @@
+{
+  "keep_duplicates": {
+    "train_rows": 170884,
+    "train_frauds": 295,
+    "test_rows": 56962,
+    "test_frauds": 99,
+    "test_ap": 0.873016018527149,
+    "test_roc_auc": 0.9809183405019011,
+    "test_rows_feature_identical_to_train": 271,
+    "overlap_rate": 0.004757557670025631
+  },
+  "drop_duplicates": {
+    "train": {
+      "rows": 170235,
+      "frauds": 284
+    },
+    "val": {
+      "rows": 56745,
+      "frauds": 94
+    },
+    "test": {
+      "rows": 56746,
+      "frauds": 95
+    },
+    "test_ap": 0.8609467817079263,
+    "test_roc_auc": 0.9767046431103088
+  }
+}

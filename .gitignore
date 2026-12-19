@@ -1,0 +1,19 @@
+# data (download with src/download_data.py)
+data/*.arff
+data/*.pkl
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+# local environments
+.venv/
+.pylibs*/
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+# report build scratch
+report_build/_*
+
+# local run logs may contain environment paths
+results/*.log

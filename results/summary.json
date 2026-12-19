@@ -1,0 +1,115 @@
+{
+  "raw_rows": 284807,
+  "raw_frauds": 492,
+  "raw_duplicates": 1081,
+  "raw_duplicate_frauds": 19,
+  "missing_values": 0,
+  "time_min_seconds": 0.0,
+  "time_max_seconds": 172792.0,
+  "amount_mean_legit": 88.29102242231328,
+  "amount_mean_fraud": 122.21132113821139,
+  "amount_median_legit": 22.0,
+  "amount_median_fraud": 9.25,
+  "clean_rows": 283726,
+  "clean_frauds": 473,
+  "clean_fraud_rate": 0.001667101358352777,
+  "imbalance_ratio": 598.8435517970402,
+  "day_counts": {
+    "0": {
+      "rows": 144236,
+      "frauds": 272
+    },
+    "1": {
+      "rows": 139490,
+      "frauds": 201
+    }
+  },
+  "split": {
+    "train": {
+      "rows": 170235,
+      "frauds": 284
+    },
+    "val": {
+      "rows": 56745,
+      "frauds": 94
+    },
+    "test": {
+      "rows": 56746,
+      "frauds": 95
+    }
+  },
+  "selected_positive_weight": 1,
+  "focal_best": {
+    "alpha": 0.75,
+    "gamma": 1.0,
+    "val_ap": 0.7000302541011245
+  },
+  "oracle_test_cost_threshold": 0.00048433244665505097,
+  "oracle_test_cost_per_1000": 18.344905367779226,
+  "threshold_transfer": {
+    "raw_transferred_threshold": 0.0004532708469006501,
+    "raw_test_cost_per_1000": 18.433017305184507,
+    "platt_transferred_threshold": 0.009194394802632936,
+    "platt_test_cost_per_1000": 19.878053078631094,
+    "isotonic_transferred_threshold": 0.010752688172043012,
+    "isotonic_test_cost_per_1000": 18.433017305184507,
+    "oracle_test_cost_per_1000": 18.344905367779226,
+    "theory_test_cost_per_1000": 21.46406795192613
+  },
+  "test_bootstrap": {
+    "n_resamples": 300,
+    "ap_mean": 0.866329813441439,
+    "ap_ci95": [
+      0.7961625393779709,
+      0.9315894716677237
+    ],
+    "auc_mean": 0.9780225106671109,
+    "auc_ci95": [
+      0.9609973930799747,
+      0.9940193207306603
+    ]
+  },
+  "final_test": {
+    "threshold": 0.5,
+    "ap": 0.8609467817079263,
+    "roc_auc": 0.9767046431103088,
+    "brier": 0.00039016634517050774,
+    "ece": 0.0003896727724109307,
+    "precision": 0.9615384615384616,
+    "recall": 0.7894736842105263,
+    "f1": 0.8670520231213873,
+    "accuracy": 0.9995946850879357,
+    "tp": 75,
+    "fp": 3,
+    "fn": 20,
+    "tn": 56648,
+    "alert_rate": 0.0013745462235223629,
+    "recall_at_1fpr": 0.9157894736842105,
+    "precision_at_80recall": 0.9382716049382716,
+    "cost_at_0.5": 35.29764212455504,
+    "model": "HGB_w1"
+  },
+  "focal_test": {
+    "threshold": 0.5,
+    "ap": 0.7455813585943669,
+    "roc_auc": 0.9680537064891315,
+    "brier": 0.0010578561414184928,
+    "ece": 0.018100386000085282,
+    "precision": 0.8,
+    "recall": 0.7157894736842105,
+    "f1": 0.7555555555555556,
+    "accuracy": 0.9992246149508336,
+    "tp": 68,
+    "fp": 17,
+    "fn": 27,
+    "tn": 56634,
+    "alert_rate": 0.0014979029358897543,
+    "recall_at_1fpr": 0.8842105263157894,
+    "precision_at_80recall": 0.8172043010752689,
+    "cost_at_0.5": 47.88002678602897,
+    "alpha": 0.75,
+    "gamma": 1.0
+  },
+  "runtime_seconds": 612.3677411079407,
+  "main_calibrator": "platt"
+}
